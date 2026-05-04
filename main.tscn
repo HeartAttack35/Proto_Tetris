@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cmyxmqdjcmwb3"]
+
+[ext_resource type="Script" uid="uid://cvflnxl18wtc5" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://dru5gd6aon1cy" path="res://tile_map_layer.gd" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1363679156]
+script = ExtResource("1_0xm2m")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=385380659]
+script = ExtResource("2_h2yge")
